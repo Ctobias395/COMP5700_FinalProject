@@ -8,4 +8,5 @@ dist/
 *.exe
 *.spec
 .env
-outputs/binary_test/
+outputs/
+binary_test/
